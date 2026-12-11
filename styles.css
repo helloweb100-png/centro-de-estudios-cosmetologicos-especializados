@@ -151,7 +151,7 @@ html.no-js #loader{display:none}
 .slot>span{grid-area:1/1;opacity:0;animation:slot 9s infinite}
 .slot>span:nth-child(2){animation-delay:3s}
 .slot>span:nth-child(3){animation-delay:6s}
-.slot em{font-style:normal;color:var(--esmeralda-ink)}
+.slot em{font-style:normal;color:var(--esmeralda-ink);white-space:nowrap}
 .h1{font-family:var(--f-d);font-weight:600;font-variation-settings:'opsz' 144;font-size:clamp(2.45rem,9.2vw,6.4rem);line-height:1.02;letter-spacing:-.02em;margin:1.2rem 0 1.2rem}
 .hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.16em;margin-bottom:-.16em}
 .hw>span{display:inline-block}
@@ -251,7 +251,9 @@ html.sj:not(.rm) .ext{margin-bottom:.4rem}
 html.sj:not(.rm) .dpanels{display:grid;gap:0}
 html.sj:not(.rm) .dp{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(24px);filter:blur(6px);transition:opacity .6s var(--ease),transform .6s var(--ease),filter .6s var(--ease),visibility 0s .6s;padding:1.1rem 1.2rem}
 html.sj:not(.rm) .dp.on{opacity:1;visibility:visible;transform:none;filter:none;transition-delay:0s}
+html.sj:not(.rm) .dp{align-self:center} /* cada tarjeta con su altura natural: la de Dermatocosmiatría es más larga y no debe estirar a las otras */
 html.sj:not(.rm) .dp .dia{margin:.6rem 0 .8rem}
+@media (max-width:420px){html.sj:not(.rm) .dp[data-i="2"] .dia{gap:.3rem .4rem}html.sj:not(.rm) .dp[data-i="2"] .dia li{font-size:.76rem;padding:.2rem .6rem}} /* 4 chips en la tarjeta de Dermatocosmiatría: más compactos en pantallas chicas */
 html.sj:not(.rm) .dp p:not(.lchip):not(.dp-k){font-size:.92rem;line-height:1.45}
 html.sj:not(.rm) .rail{display:flex;align-items:center;justify-content:center;gap:1.4rem;position:relative;height:30px;margin-top:.5rem}
 .rail-line{position:absolute;left:calc(50% - 2.4rem - 14px);right:calc(50% - 2.4rem - 14px);top:50%;height:2px;background:rgba(140,198,63,.35);transform:translateY(-50%)}
